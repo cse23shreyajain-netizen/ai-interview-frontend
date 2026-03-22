@@ -1,0 +1,149 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+width:100%;
+height:100vh;
+overflow:hidden;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+.landing-container{
+position:relative;
+width:100vw;
+height:100vh;
+}
+
+.landing-image{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* LOGIN BUTTON POSITION */
+
+.login-overlay{
+position:absolute;
+bottom:100px;
+left:200px;
+
+width:260px;
+height:5px;
+
+background:transparent;
+border:none;
+cursor:pointer;
+}
+
+/* REGISTER BUTTON POSITION */
+
+.register-overlay{
+position:absolute;
+bottom:100px;
+left:450px;
+
+width:300px;
+height:5px;
+
+background:transparent;
+border:none;
+cursor:pointer;
+}
+
+/* LOGIN BACKGROUND */
+
+.login-background {
+  background-image: url("/src/assets/background.jpg"); 
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* LOGIN BOX */
+
+.login-container {
+  background: rgba(0,0,0,0.6);
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+}
+
+/* INPUT FIELDS */
+
+.login-container input {
+  display: block;
+  width: 280px;
+  padding: 12px;
+  margin: 15px auto;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+}
+
+/* LOGIN BUTTON */
+
+.login-container button {
+  width: 300px;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background-color: #0056b3;
+}
+
+/* FIX FULL DESKTOP WIDTH */
+
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+/* make login page full screen */
+
+.login-background {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* REMOVE BLUE LINE FROM BUTTONS */
+
+button {
+  outline: none;
+  border: none;
+}
+
+button:focus {
+  outline: none;
+}
+
+/* if your buttons are inside links */
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
